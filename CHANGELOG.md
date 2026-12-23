@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-23
+
+**macOS CI runs in its own workflow, so nothing waits for it**
+Asked: still see real macOS failures, without waiting for runners that are slow to start.
+
+- **new** `.github/workflows/macos.yml`: the macOS jobs, moved as they were.
+- The other workflows no longer have macOS in their matrices; docs that describe CI say so.
+
 ## 2026-11-11
 
 **Adopt the shared Python tooling (branch `claude/project-thread-iw7199`)**
