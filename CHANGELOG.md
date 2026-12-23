@@ -6,7 +6,7 @@
 Asked: still see real macOS failures, without waiting for runners that are slow to start.
 
 - **new** `.github/workflows/macos.yml`: the macOS jobs, moved as they were.
-- The other workflows no longer have macOS in their matrices; docs that describe CI say so.
+- The other workflows no longer have macOS in their matrices.
 
 ## 2026-11-11
 
