@@ -5,7 +5,7 @@ description = "Spec-driven CLI for the TP-Link Omada controller API"
 readme = "README.md"
 requires-python = ">=3.13"   # tplink-omada-client needs 3.13
 license = { text = "MIT" }
-dependencies = ["tplink-omada-client>=1.5.13,<1.6"]
+dependencies = ["tplink-omada-client>=1.5.15,<1.6"]
 
 [dependency-groups]
 dev = [
