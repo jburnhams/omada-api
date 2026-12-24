@@ -40,7 +40,7 @@ It is plain, unauthenticated UDP: keep it on the LAN.
 ## Notes
 
 - Writes change a live network. A wrong WAN setting can cut the internet; check the result of every write, and keep a way to undo it.
-- It reaches into two private attributes of `tplink-omada-client`'s session (`_api`, `_site_id`), which is why that dependency is pinned to `>=1.5.13,<1.6`.
+- It reaches into two private attributes of `tplink-omada-client`'s session (`_api`, `_site_id`), which is why that dependency is pinned to `>=1.5.15,<1.6`.
 - Not affiliated with TP-Link.
 
 ## Development
